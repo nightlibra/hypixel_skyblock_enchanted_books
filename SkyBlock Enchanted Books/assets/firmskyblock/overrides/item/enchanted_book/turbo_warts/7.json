@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/turbo_warts/7",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.turbo_warts",
+            "int": "7"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(.*Turbo-Warts.(7|VII)\\b.*)"}
+      }
+    ]
+  }
+}

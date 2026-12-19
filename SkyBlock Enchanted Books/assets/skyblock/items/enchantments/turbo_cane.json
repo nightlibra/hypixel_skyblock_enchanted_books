@@ -1,0 +1,89 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "catharsis:enchanted_book_level",
+    "entries": [
+      {
+        "threshold": 0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/0"
+        }
+      },
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/1"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/2"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/3"
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/4"
+        }
+      },
+      {
+        "threshold": 5,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/5"
+        }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/6"
+        }
+      },
+      {
+        "threshold": 7,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/7"
+        }
+      },
+      {
+        "threshold": 8,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/8"
+        }
+      },
+      {
+        "threshold": 9,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/9"
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/turbo_cane/10"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "firmskyblock:item/enchanted_book/turbo_cane/0"
+    }
+  }
+}

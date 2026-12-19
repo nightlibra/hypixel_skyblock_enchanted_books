@@ -1,0 +1,89 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "catharsis:enchanted_book_level",
+    "entries": [
+      {
+        "threshold": 0,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/0"
+        }
+      },
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/1"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/2"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/3"
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/4"
+        }
+      },
+      {
+        "threshold": 5,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/5"
+        }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/6"
+        }
+      },
+      {
+        "threshold": 7,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/7"
+        }
+      },
+      {
+        "threshold": 8,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/8"
+        }
+      },
+      {
+        "threshold": 9,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/9"
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "minecraft:model",
+          "model": "firmskyblock:item/enchanted_book/ultimate_combo/10"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "firmskyblock:item/enchanted_book/ultimate_combo/0"
+    }
+  }
+}

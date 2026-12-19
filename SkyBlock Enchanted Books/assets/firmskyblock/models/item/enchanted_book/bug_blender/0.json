@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/enchanted_book/bug_blender",
+        "layer1": "skyblock:item/enchanted_book/rarity/common"
+    }
+}

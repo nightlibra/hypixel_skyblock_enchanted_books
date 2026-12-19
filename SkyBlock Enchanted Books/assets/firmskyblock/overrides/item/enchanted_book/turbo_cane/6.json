@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/turbo_cane/6",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.turbo_cane",
+            "int": "6"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(.*Turbo-Cane.(6|VI)\\b.*)"}
+      }
+    ]
+  }
+}

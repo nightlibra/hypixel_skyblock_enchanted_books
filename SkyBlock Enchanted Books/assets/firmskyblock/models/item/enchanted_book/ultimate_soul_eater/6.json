@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/enchanted_book/ultimate_soul_eater",
+        "layer1": "skyblock:item/enchanted_book/rarity/rare",
+        "layer2": "skyblock:item/enchanted_book/level/6"
+    }
+}

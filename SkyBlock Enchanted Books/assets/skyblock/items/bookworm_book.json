@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "catharsis:data_type",
+    "data_type": "recombobulator",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "firmskyblock:item/rarity_upgrades/bookworm_book"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "firmskyblock:item/bookworm_book"
+    }
+  }
+}
