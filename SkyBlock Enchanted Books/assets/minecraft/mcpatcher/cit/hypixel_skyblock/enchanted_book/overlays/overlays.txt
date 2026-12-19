@@ -1,4 +1,5 @@
 overlays.png - all overlays & icon textures used
+overlays_old.png - textures from v1
 overlays(folder) - base png & properties files
 storage(folder) - paint.net files for compressed texture storage & /eg gif
 
