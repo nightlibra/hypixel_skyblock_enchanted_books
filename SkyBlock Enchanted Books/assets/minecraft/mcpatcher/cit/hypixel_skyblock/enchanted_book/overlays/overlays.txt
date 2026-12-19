@@ -1,6 +1,6 @@
 overlays.png - all overlays & icon textures used
 overlays(folder) - base png & properties files
-pdn(folder) - paint.net extension files for compressed texture storage
+storage(folder) - paint.net files for compressed texture storage & /eg gif
 
 
 Created by: nightlibra
