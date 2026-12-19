@@ -1,0 +1,18 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "firmskyblock:item/moby_duck_collector_edition",
+        "layer1": "firmskyblock:item/enchanted_book/rarity/epic"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "firmament:extra_attributes": {
+                    "path": "rarity_upgrades",
+                    "int": "1"
+                }
+            },
+            "model": "firmskyblock:item/moby_duck_collector_edition_recombobulated"
+        }
+    ]
+}

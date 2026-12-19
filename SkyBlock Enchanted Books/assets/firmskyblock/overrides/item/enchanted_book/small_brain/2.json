@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/small_brain/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.small_brain",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Small Brain.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/quick_bite/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.quick_bite",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Quick Bite.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}
