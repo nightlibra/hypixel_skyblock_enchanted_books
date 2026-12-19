@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/scroll/implosion_scroll_overlay",
+        "layer1": "skyblock:item/scroll/implosion_scroll"
+    }
+}
