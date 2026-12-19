@@ -1,6 +1,7 @@
 Made by nightlibra for Hypixel SkyBlock.
 
 - https://modrinth.com/resourcepack/hypixel-skyblock-enchanted-books
+- https://github.com/nightlibra/hypixel_skyblock_enchanted_books
 - https://discord.gg/M7HqWKxDxS
 - https://hypixel.net/threads/4026138/
 
