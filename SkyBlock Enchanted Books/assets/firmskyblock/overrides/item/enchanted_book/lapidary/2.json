@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/lapidary/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.lapidary",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Lapidary.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

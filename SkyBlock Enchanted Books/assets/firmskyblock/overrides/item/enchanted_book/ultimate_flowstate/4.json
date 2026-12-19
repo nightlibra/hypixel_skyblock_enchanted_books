@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/ultimate_flowstate/4",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.ultimate_flowstate",
+            "int": "4"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Flowstate.(4|IV)\\b.*)"}
+      }
+    ]
+  }
+}
