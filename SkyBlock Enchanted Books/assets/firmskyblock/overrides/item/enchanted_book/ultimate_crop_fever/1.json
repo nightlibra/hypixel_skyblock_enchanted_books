@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/ultimate_crop_fever/1",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.ultimate_crop_fever",
+            "int": "1"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(.*Crop Fever.(1|I)\\b.*)"}
+      }
+    ]
+  }
+}

@@ -5,7 +5,6 @@ Made by nightlibra for Hypixel SkyBlock.
 
 
 This texture pack requires one of the following mods to work.
-- OptiFine (https://optifine.net)
 - Firmament (https://modrinth.com/mod/firmament)
 
 

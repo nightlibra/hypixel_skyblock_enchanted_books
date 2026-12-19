@@ -1,0 +1,12 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/enchanted_book/ultimate_crop_fever",
+        "layer1": "skyblock:item/enchanted_book/ultimate_crop_fever_1",
+        "layer2": "skyblock:item/enchanted_book/ultimate_crop_fever_2",
+        "layer3": "skyblock:item/enchanted_book/ultimate_crop_fever_3",
+        "layer4": "skyblock:item/enchanted_book/ultimate_crop_fever_overlay",
+        "layer5": "skyblock:item/enchanted_book/rarity/common",
+        "layer6": "skyblock:item/enchanted_book/level/4"
+    }
+}
