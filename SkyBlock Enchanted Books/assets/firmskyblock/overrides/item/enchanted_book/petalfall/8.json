@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/petalfall/8",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.petalfall",
+            "int": "8"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Petalfall.(8|VIII)\\b.*)"}
+      }
+    ]
+  }
+}

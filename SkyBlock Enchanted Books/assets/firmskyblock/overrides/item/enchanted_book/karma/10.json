@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/karma/10",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.karma",
+            "int": "10"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Karma.(10|X)\\b.*)"}
+      }
+    ]
+  }
+}

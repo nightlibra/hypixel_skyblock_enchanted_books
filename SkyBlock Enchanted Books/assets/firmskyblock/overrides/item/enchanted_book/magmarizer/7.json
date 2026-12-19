@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/magmarizer/7",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.magmarizer",
+            "int": "7"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Pyroclasm.(7|VII)\\b.*)"}
+      }
+    ]
+  }
+}

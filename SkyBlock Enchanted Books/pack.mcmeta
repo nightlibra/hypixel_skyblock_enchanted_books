@@ -4,10 +4,10 @@
     "supported_formats": [55, 1000],
     "min_format": 55,
     "max_format": 1000,
-    "description": "§aEnchanted Book Overlay §e§lv4.8§r §6Hypixel SkyBlock §8-nightlibra§r"
+    "description": "§aEnchanted Book Overlay §e§lv4.9§r §6Hypixel SkyBlock §8-nightlibra§r"
   },
   "meta": {
-    "version": ["v4.8", "mc:1.21.5+"],
+    "version": ["v4.9", "mc:1.21.5+"],
     "discord": "https://discord.gg/M7HqWKxDxS"
   }
 }
