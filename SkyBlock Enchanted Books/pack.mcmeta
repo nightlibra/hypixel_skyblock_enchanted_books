@@ -1,7 +1,14 @@
 ﻿{
   "pack": {
     "pack_format": 1,
-    "pack_version": 18,
-    "description": "§aEnchanted Book Overlay §e§lv3.10§r §6Hypixel SkyBlock §8-nightlibra§r"
+    "supported_formats": {"min_inclusive": 1, "max_inclusive": 100},
+    "description": "§aEnchanted Book Overlay §e§lv4.0§r §6Hypixel SkyBlock §8-nightlibra§r"
+  },
+
+  "meta": {
+    "pack_version": "18",
+    "game_version": "1.8.9, 1.21",
+    "description": "A resource pack that applies individual textures to the custom enchanted books in Hypixel SkyBlock.",
+    "discord": "https://discord.gg/M7HqWKxDxS"
   }
 }

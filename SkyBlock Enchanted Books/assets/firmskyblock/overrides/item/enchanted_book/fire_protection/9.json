@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/fire_protection/9",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.fire_protection",
+            "int": "9"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Fire Protection.(9|IX)\\b.*)"}
+      }
+    ]
+  }
+}

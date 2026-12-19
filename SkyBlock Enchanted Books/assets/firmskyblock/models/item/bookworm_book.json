@@ -1,0 +1,18 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "firmskyblock:item/bookworm_book",
+        "layer1": "firmskyblock:item/enchanted_book/rarity/rare"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "firmament:extra_attributes": {
+                    "path": "rarity_upgrades",
+                    "int": "1"
+                }
+            },
+            "model": "firmskyblock:item/bookworm_book_recombobulated"
+        }
+    ]
+}

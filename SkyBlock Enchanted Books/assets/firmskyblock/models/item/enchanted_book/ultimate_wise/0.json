@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "firmskyblock:item/enchanted_book/ultimate_wise",
+        "layer1": "firmskyblock:item/enchanted_book/rarity/common"
+    }
+}

@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/turbo_potato/5",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.turbo_potato",
+            "int": "5"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Turbo-Potato.(5|V)\\b.*)"}
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/ice_cold/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.ice_cold",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Ice Cold.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}

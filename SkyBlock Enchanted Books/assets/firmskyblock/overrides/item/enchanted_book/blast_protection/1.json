@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/blast_protection/1",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.blast_protection",
+            "int": "1"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Blast Protection.(1|I)\\b.*)"}
+      }
+    ]
+  }
+}

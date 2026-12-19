@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/smarty_pants/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.smarty_pants",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Smarty Pants.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

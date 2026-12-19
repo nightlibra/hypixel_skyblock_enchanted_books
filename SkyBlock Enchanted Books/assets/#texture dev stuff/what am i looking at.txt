@@ -1,0 +1,2 @@
+storage folder - placeholder and stored files
+overlays.png - all used textures in a single file for easy access

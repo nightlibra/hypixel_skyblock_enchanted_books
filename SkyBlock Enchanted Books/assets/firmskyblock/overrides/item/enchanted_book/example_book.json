@@ -1,0 +1,11 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/example_book",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:extra_attributes": {
+        "path": "id",
+        "string": "MAXED_ENCHANT_BOOK"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/vicious/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.vicious",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Vicious.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

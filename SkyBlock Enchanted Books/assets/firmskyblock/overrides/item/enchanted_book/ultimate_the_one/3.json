@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/ultimate_the_one/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.ultimate_the_one",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(The One.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}

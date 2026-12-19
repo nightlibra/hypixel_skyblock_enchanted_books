@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/prosperity/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.prosperity",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Prosperity.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}

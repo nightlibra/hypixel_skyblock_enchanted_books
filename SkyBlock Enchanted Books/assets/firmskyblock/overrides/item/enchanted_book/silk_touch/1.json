@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/silk_touch/1",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.silk_touch",
+            "int": "1"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Silk Touch.(1|I)\\b.*)"}
+      }
+    ]
+  }
+}

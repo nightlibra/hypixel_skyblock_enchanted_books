@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/champion/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.champion",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Champion.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

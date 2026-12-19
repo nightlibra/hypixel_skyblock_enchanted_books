@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/dragon_hunter/5",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.dragon_hunter",
+            "int": "5"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Dragon Hunter.(5|V)\\b.*)"}
+      }
+    ]
+  }
+}

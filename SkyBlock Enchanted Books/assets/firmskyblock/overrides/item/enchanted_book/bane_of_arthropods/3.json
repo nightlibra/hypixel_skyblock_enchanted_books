@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/bane_of_arthropods/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.bane_of_arthropods",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Bane of Arthropods.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}

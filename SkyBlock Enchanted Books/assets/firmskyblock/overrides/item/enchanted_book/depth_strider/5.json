@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/depth_strider/5",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.depth_strider",
+            "int": "5"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Depth Strider.(5|V)\\b.*)"}
+      }
+    ]
+  }
+}

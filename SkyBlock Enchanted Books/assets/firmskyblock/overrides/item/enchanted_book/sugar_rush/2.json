@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/sugar_rush/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.sugar_rush",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Sugar Rush.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

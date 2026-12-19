@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/big_brain/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.big_brain",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Big Brain.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

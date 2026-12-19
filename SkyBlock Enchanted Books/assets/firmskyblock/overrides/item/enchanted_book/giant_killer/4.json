@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/giant_killer/4",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.giant_killer",
+            "int": "4"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Giant Killer.(4|IV)\\b.*)"}
+      }
+    ]
+  }
+}

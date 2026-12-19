@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/fire_aspect/1",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.fire_aspect",
+            "int": "1"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Fire Aspect.(1|I)\\b.*)"}
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/critical/4",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.critical",
+            "int": "4"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Critical.(4|IV)\\b.*)"}
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "firmskyblock:item/enchanted_book/thunderlord",
+        "layer1": "firmskyblock:item/enchanted_book/rarity/common"
+    }
+}

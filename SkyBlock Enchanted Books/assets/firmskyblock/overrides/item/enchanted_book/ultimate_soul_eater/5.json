@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/ultimate_soul_eater/5",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.ultimate_soul_eater",
+            "int": "5"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Soul Eater.(5|V)\\b.*)"}
+      }
+    ]
+  }
+}

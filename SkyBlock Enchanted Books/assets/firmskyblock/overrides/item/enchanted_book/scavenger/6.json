@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/scavenger/6",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.scavenger",
+            "int": "6"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Scavenger.(6|VI)\\b.*)"}
+      }
+    ]
+  }
+}

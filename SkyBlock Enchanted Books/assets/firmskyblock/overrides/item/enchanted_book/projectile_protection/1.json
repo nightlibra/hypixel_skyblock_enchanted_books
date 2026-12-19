@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/projectile_protection/1",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.projectile_protection",
+            "int": "1"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Projectile Protection.(1|I)\\b.*)"}
+      }
+    ]
+  }
+}

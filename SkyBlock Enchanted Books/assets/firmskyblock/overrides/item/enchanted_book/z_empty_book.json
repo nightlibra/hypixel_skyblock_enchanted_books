@@ -1,0 +1,11 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/empty_book",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:extra_attributes": {
+        "path": "id",
+        "string": {"regex":".*"}
+    }
+  }
+}

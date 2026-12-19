@@ -1,0 +1,8 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/knockback/0",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:display_name": "Knockback"
+  }
+}

@@ -1,0 +1,18 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "firmskyblock:item/book_of_stats",
+        "layer1": "firmskyblock:item/enchanted_book/rarity/epic"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "firmament:extra_attributes": {
+                    "path": "rarity_upgrades",
+                    "int": "1"
+                }
+            },
+            "model": "firmskyblock:item/book_of_stats_recombobulated"
+        }
+    ]
+}

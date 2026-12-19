@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/looting/4",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.looting",
+            "int": "4"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Looting.(4|IV)\\b.*)"}
+      }
+    ]
+  }
+}

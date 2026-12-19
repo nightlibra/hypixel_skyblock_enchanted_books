@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/cultivating/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.cultivating",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Cultivating.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

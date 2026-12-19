@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/pesterminator/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.pesterminator",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Pesterminator.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}

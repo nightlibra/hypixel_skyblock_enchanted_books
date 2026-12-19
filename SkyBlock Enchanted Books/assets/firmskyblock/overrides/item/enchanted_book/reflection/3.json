@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/reflection/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.reflection",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Reflection.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}

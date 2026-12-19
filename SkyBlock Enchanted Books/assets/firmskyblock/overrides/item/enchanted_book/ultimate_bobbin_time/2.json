@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/ultimate_bobbin_time/2",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.ultimate_bobbin_time",
+            "int": "2"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Bobbin' Time.(2|II)\\b.*)"}
+      }
+    ]
+  }
+}

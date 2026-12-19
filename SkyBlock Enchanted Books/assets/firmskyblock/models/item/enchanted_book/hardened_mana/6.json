@@ -1,0 +1,8 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "firmskyblock:item/enchanted_book/hardened_mana",
+        "layer1": "firmskyblock:item/enchanted_book/rarity/rare",
+        "layer2": "firmskyblock:item/enchanted_book/level/6"
+    }
+}

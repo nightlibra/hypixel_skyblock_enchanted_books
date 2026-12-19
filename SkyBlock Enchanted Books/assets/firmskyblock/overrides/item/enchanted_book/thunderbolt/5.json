@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/thunderbolt/5",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.thunderbolt",
+            "int": "5"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Thunderbolt.(5|V)\\b.*)"}
+      }
+    ]
+  }
+}

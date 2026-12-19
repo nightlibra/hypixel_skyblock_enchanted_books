@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/turbo_mushrooms/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.turbo_mushrooms",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Turbo-Mushrooms.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/expertise/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.expertise",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(Expertise.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}
