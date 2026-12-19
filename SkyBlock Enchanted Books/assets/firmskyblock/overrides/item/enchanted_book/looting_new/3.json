@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/looting_new/3",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.looting_new",
+            "int": "3"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(.*Looting.(3|III)\\b.*)"}
+      }
+    ]
+  }
+}
