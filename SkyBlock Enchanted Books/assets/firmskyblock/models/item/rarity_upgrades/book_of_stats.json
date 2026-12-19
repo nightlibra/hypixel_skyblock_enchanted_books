@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/book/book_of_stats",
+        "layer1": "skyblock:item/book/rarity/legendary"
+    }
+}

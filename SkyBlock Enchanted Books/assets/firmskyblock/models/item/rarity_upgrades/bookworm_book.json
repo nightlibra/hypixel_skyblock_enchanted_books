@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/book/bookworm_book",
+        "layer1": "skyblock:item/book/rarity/epic"
+    }
+}

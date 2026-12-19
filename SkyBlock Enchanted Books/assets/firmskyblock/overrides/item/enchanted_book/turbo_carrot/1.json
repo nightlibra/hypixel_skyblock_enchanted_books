@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Turbo-Carrot.(1|I)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Turbo-Carrot.(1|I)\\b.*)"}
       }
     ]
   }

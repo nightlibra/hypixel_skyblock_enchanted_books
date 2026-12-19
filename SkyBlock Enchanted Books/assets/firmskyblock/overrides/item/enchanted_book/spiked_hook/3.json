@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Spiked Hook.(3|III)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Spiked Hook.(3|III)\\b.*)"}
       }
     ]
   }

@@ -1,7 +1,0 @@
-{
-    "parent": "minecraft:item/generated",
-    "textures": {
-        "layer0": "firmskyblock:item/fuming_potato_book",
-        "layer1": "firmskyblock:item/enchanted_book/rarity/legendary"
-    }
-}

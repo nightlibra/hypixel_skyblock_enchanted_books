@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Strong Mana.(7|VII)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Strong Mana.(7|VII)\\b.*)"}
       }
     ]
   }

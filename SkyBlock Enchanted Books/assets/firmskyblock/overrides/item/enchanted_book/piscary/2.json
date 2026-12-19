@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Piscary.(2|II)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Piscary.(2|II)\\b.*)"}
       }
     ]
   }

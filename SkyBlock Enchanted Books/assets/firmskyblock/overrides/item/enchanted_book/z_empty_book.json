@@ -5,7 +5,7 @@
     "firmament:item": "minecraft:enchanted_book",
     "firmament:extra_attributes": {
         "path": "id",
-        "string": {"regex":".*"}
+        "string": "ENCHANTED_BOOK"
     }
   }
 }

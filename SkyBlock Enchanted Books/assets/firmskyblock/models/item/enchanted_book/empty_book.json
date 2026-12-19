@@ -1,6 +1,6 @@
 {
     "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "firmskyblock:item/enchanted_book/null"
+        "layer0": "skyblock:item/enchanted_book/null"
     }
 }

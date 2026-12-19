@@ -1,0 +1,18 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/book/wet_book",
+        "layer1": "skyblock:item/book/rarity/epic"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "firmament:extra_attributes": {
+                    "path": "rarity_upgrades",
+                    "int": "1"
+                }
+            },
+            "model": "firmskyblock:item/rarity_upgrades/wet_book"
+        }
+    ]
+}

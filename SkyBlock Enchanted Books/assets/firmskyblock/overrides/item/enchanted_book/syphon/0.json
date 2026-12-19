@@ -3,6 +3,6 @@
   "model": "firmskyblock:enchanted_book/syphon/0",
   "predicate": {
     "firmament:item": "minecraft:enchanted_book",
-    "firmament:display_name": "Syphon"
+    "firmament:display_name": "Drain"
   }
 }

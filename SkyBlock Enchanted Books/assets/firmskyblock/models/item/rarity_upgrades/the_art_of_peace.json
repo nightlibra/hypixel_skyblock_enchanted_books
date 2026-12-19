@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/book/the_art_of_peace",
+        "layer1": "skyblock:item/book/rarity/mythic"
+    }
+}

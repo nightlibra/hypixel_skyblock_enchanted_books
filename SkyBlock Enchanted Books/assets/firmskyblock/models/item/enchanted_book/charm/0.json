@@ -1,7 +1,7 @@
 {
     "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "firmskyblock:item/enchanted_book/charm",
-        "layer1": "firmskyblock:item/enchanted_book/rarity/common"
+        "layer0": "skyblock:item/enchanted_book/charm",
+        "layer1": "skyblock:item/enchanted_book/rarity/common"
     }
 }

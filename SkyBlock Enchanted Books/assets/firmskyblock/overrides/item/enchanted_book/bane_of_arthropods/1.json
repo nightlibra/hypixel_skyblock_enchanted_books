@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Bane of Arthropods.(1|I)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Bane of Arthropods.(1|I)\\b.*)"}
       }
     ]
   }

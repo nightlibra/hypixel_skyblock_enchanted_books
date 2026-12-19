@@ -1,7 +1,0 @@
-{
-    "parent": "minecraft:item/generated",
-    "textures": {
-        "layer0": "firmskyblock:item/the_art_of_war",
-        "layer1": "firmskyblock:item/enchanted_book/rarity/mythic"
-    }
-}

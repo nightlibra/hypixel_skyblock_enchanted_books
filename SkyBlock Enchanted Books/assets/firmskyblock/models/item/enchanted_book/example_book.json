@@ -1,7 +1,7 @@
 {
     "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "firmskyblock:item/enchanted_book/omnibook",
-        "layer1": "firmskyblock:item/enchanted_book/rarity/special"
+        "layer0": "skyblock:item/enchanted_book/maxed_enchant_book",
+        "layer1": "skyblock:item/enchanted_book/rarity/special"
     }
 }

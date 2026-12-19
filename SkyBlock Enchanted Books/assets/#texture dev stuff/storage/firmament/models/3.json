@@ -1,8 +1,0 @@
-{
-    "parent": "minecraft:item/generated",
-    "textures": {
-        "layer0": "firmskyblock:item/enchanted_book/",
-        "layer1": "firmskyblock:item/enchanted_book/rarity/common",
-        "layer2": "firmskyblock:item/enchanted_book/level/3"
-    }
-}

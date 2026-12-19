@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Chimera.(5|V)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Chimera.(5|V)\\b.*)"}
       }
     ]
   }

@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Champion.(8|VIII)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Champion.(8|VIII)\\b.*)"}
       }
     ]
   }

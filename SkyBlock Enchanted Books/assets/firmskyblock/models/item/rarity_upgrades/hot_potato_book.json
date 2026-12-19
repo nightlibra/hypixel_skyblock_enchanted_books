@@ -1,0 +1,7 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "skyblock:item/book/hot_potato_book",
+        "layer1": "skyblock:item/book/rarity/legendary"
+    }
+}

@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Expertise.(3|III)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Expertise.(3|III)\\b.*)"}
       }
     ]
   }

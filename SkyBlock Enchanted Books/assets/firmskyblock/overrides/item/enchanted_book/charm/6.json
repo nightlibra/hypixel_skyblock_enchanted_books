@@ -1,0 +1,18 @@
+{
+  "screen": "firmament:always",
+  "model": "firmskyblock:enchanted_book/charm/6",
+  "predicate": {
+    "firmament:item": "minecraft:enchanted_book",
+    "firmament:any": [
+      {
+        "firmament:extra_attributes": {
+            "path": "enchantments.charm",
+            "int": "6"
+        }
+      },
+      {
+        "firmament:display_name": {"regex": "(.*Charm.(6|VI)\\b.*)"}
+      }
+    ]
+  }
+}

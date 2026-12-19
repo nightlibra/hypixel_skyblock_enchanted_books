@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Hecatomb.(10|X)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Hecatomb.(10|X)\\b.*)"}
       }
     ]
   }

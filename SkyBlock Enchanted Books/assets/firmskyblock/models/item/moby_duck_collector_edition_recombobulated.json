@@ -1,7 +1,0 @@
-{
-    "parent": "minecraft:item/generated",
-    "textures": {
-        "layer0": "firmskyblock:item/moby_duck_collector_edition",
-        "layer1": "firmskyblock:item/enchanted_book/rarity/legendary"
-    }
-}

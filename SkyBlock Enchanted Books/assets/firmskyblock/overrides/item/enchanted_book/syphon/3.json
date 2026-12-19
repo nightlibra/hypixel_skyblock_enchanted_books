@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Syphon.(3|III)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Drain.(3|III)\\b.*)"}
       }
     ]
   }

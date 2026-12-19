@@ -1,8 +1,8 @@
 {
     "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "firmskyblock:item/the_art_of_peace",
-        "layer1": "firmskyblock:item/enchanted_book/rarity/legendary"
+        "layer0": "skyblock:item/book/the_art_of_peace",
+        "layer1": "skyblock:item/book/rarity/legendary"
     },
     "overrides": [
         {
@@ -12,7 +12,7 @@
                     "int": "1"
                 }
             },
-            "model": "firmskyblock:item/the_art_of_peace_recombobulated"
+            "model": "firmskyblock:item/rarity_upgrades/the_art_of_peace"
         }
     ]
 }

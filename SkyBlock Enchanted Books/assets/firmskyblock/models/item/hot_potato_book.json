@@ -1,8 +1,8 @@
 {
     "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "firmskyblock:item/hot_potato_book",
-        "layer1": "firmskyblock:item/enchanted_book/rarity/epic"
+        "layer0": "skyblock:item/book/hot_potato_book",
+        "layer1": "skyblock:item/book/rarity/epic"
     },
     "overrides": [
         {
@@ -12,7 +12,7 @@
                     "int": "1"
                 }
             },
-            "model": "firmskyblock:item/hot_potato_book_recombobulated"
+            "model": "firmskyblock:item/rarity_upgrades/hot_potato_book"
         }
     ]
 }

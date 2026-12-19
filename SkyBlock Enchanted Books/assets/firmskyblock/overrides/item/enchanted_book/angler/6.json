@@ -11,7 +11,7 @@
         }
       },
       {
-        "firmament:display_name": {"regex": "(Angler.(6|VI)\\b.*)"}
+        "firmament:display_name": {"regex": "(.*Angler.(6|VI)\\b.*)"}
       }
     ]
   }
